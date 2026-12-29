@@ -67,8 +67,6 @@ HISANA explains why an Arabic message looks suspicious and suggests what to do n
 
 في التقسيم المرجعي (Seed 42)، اكتشف المحرك **22 من 24** رسالة مصنّفة احتيالية بلا رابط، و**7 من 8** تحتوي على رابط. من أصل 53 تنبيهًا، وافق 29 تنبيهًا تصنيف الاحتيال وأخطأ المحرك في 24 رسالة سليمة. لذلك تمثّل التنبيهات دعوة للتحقق، وقد تخطئ في الاتجاهين.
 
-**الخطوة التالية المقترحة** هي مراجعة الإنذارات الخاطئة على الرسائل السليمة ثم تقييم المحرك على عيّنة مستقلة أكبر.
-
 </div>
 </details>
 
@@ -100,7 +98,7 @@ I proposed the story and visual approach for the [demo video](media/hisana.mp4?r
 
 Development used 338 messages. The figures below exclude 36 synthetic examples. The 302 real messages included 270 labeled legitimate and 32 labeled as scams, of which 3 were confirmed and 29 probable. We kept related templates and message families in the same fold. Both suspicious and likely-scam verdicts counted as alerts.
 
-In the reference split, the engine flagged 22 of 24 scam-labeled messages without links and 7 of 8 with links. Of 53 alerts, 29 matched scam labels and 24 were false alarms. My proposed next step is to review those false alarms and evaluate the engine on a larger, independent sample.
+In the reference split, the engine flagged 22 of 24 scam-labeled messages without links and 7 of 8 with links. Of 53 alerts, 29 matched scam labels and 24 were false alarms.
 
 </details>
 
@@ -119,6 +117,37 @@ In the reference split, the engine flagged 22 of 24 scam-labeled messages withou
 | Precision · نسبة التنبيهات الصحيحة | 54.7% | 52.5% |
 | F1 · التوازن بين الاكتشاف وصحة التنبيهات | 68.2% | 65.9% |
 | False positive rate · نسبة الإنذار الخاطئ بين الرسائل السليمة | 8.9% | 9.5% |
+
+## التحديات وفرص التحسين | Challenges and next steps
+
+<div dir="rtl">
+
+**التحدي الأبرز هو تقليل الإنذارات الخاطئة مع الحفاظ على قدرة المحرك على اكتشاف الاحتيال.** في التقسيم المرجعي (Seed 42)، رصد المحرك 29 من أصل 32 رسالة مصنّفة احتيالية (90.6%). لكنه أطلق أيضًا 24 تنبيهًا على رسائل سليمة، فكانت **29 من أصل 53 تنبيهًا صحيحة (54.7%)**.
+
+تضم العيّنة 270 رسالة سليمة مقابل 32 رسالة مصنّفة احتيالية. لذلك، رغم أن 8.9% فقط من الرسائل السليمة أثارت تنبيهًا، شكّلت هذه الرسائل 45.3% من جميع التنبيهات.
+
+**خطوات التحسين المقترحة**
+
+1. مراجعة الرسائل السليمة الـ24 التي أثارت تنبيهات، وتحسين طريقة تحليل سياق العبارات المشتركة بين الرسائل السليمة والاحتيالية.
+2. مقارنة عتبات التصنيف على بيانات التطوير، وقياس عدد الإنذارات الخاطئة التي نتجنبها وعدد الرسائل الاحتيالية التي قد يفوتها المحرك عند كل عتبة.
+3. توسيع العيّنة برسائل حقيقية أكثر تنوعًا، وتخصيص مجموعة مستقلة للتقييم النهائي بعد تثبيت النموذج والعتبة.
+
+</div>
+
+<details>
+<summary><strong>English · Challenges and next steps</strong></summary>
+
+**The main challenge is reducing false alarms while preserving recall.** In the reference split (seed 42), the engine flagged 29 of 32 scam-labeled messages (90.6% recall). It also flagged 24 legitimate messages, so **29 of 53 alerts were correct (54.7% precision)**.
+
+The sample contained 270 legitimate messages and 32 labeled as scams. With this class imbalance, a false positive rate of 8.9% among legitimate messages meant that 45.3% of all alerts were false alarms.
+
+**Proposed improvements**
+
+1. Review the 24 false alarms and refine how the model interprets phrases common to both classes in context.
+2. Compare thresholds on development data, counting false alarms avoided and scams missed at each setting.
+3. Collect more diverse real messages and reserve an independent set for final evaluation once the model and threshold are fixed.
+
+</details>
 
 ## Reproduce the analysis | إعادة حساب النتائج
 
