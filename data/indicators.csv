@@ -1,0 +1,17 @@
+feature,legitimate,scam
+ind_urgency,36,15
+ind_threat,21,10
+ind_reward,15,11
+ind_credential_request,46,1
+ind_payment_request,27,7
+ind_secrecy,0,0
+ind_link_call_to_action,22,6
+ind_contact_redirect,14,18
+ind_protective_phrase,13,1
+ind_formal_greeting,36,9
+has_url,57,8
+has_shortener_or_third_party,10,2
+brand_token_in_host,8,1
+claims_entity,264,16
+sender_prefix,12,0
+risky_request_without_protection,61,7

@@ -1,0 +1,49 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1080 430" width="1080" height="430">
+<title>Scam-labeled messages flagged by URL presence, seed 42</title>
+<rect width="1080" height="430" rx="24" fill="#07152c"/>
+<g font-family="Inter,Arial,sans-serif">
+<text x="40" y="48" font-size="19" fill="#3be0c3" font-weight="700" text-anchor="start">HISANA AI    /    V1.1.1</text>
+<text x="1040" y="48" font-size="17" fill="#acc3dc" font-weight="600" text-anchor="end">INTERNAL VALIDATION    /    SEED 42</text>
+<text x="40" y="112" font-size="43" fill="#f3f8ff" font-weight="700" text-anchor="start">24 of 32 scam-labeled messages had no link</text>
+<text x="40" y="190" font-size="22" fill="#f3f8ff" font-weight="600" text-anchor="start">Without a link</text>
+<rect x="245" y="169" width="21" height="26" rx="5" fill="#3be0c3"/>
+<rect x="272" y="169" width="21" height="26" rx="5" fill="#3be0c3"/>
+<rect x="299" y="169" width="21" height="26" rx="5" fill="#3be0c3"/>
+<rect x="326" y="169" width="21" height="26" rx="5" fill="#3be0c3"/>
+<rect x="353" y="169" width="21" height="26" rx="5" fill="#3be0c3"/>
+<rect x="380" y="169" width="21" height="26" rx="5" fill="#3be0c3"/>
+<rect x="407" y="169" width="21" height="26" rx="5" fill="#3be0c3"/>
+<rect x="434" y="169" width="21" height="26" rx="5" fill="#3be0c3"/>
+<rect x="461" y="169" width="21" height="26" rx="5" fill="#3be0c3"/>
+<rect x="488" y="169" width="21" height="26" rx="5" fill="#3be0c3"/>
+<rect x="515" y="169" width="21" height="26" rx="5" fill="#3be0c3"/>
+<rect x="542" y="169" width="21" height="26" rx="5" fill="#3be0c3"/>
+<rect x="569" y="169" width="21" height="26" rx="5" fill="#3be0c3"/>
+<rect x="596" y="169" width="21" height="26" rx="5" fill="#3be0c3"/>
+<rect x="623" y="169" width="21" height="26" rx="5" fill="#3be0c3"/>
+<rect x="650" y="169" width="21" height="26" rx="5" fill="#3be0c3"/>
+<rect x="677" y="169" width="21" height="26" rx="5" fill="#3be0c3"/>
+<rect x="704" y="169" width="21" height="26" rx="5" fill="#3be0c3"/>
+<rect x="731" y="169" width="21" height="26" rx="5" fill="#3be0c3"/>
+<rect x="758" y="169" width="21" height="26" rx="5" fill="#3be0c3"/>
+<rect x="785" y="169" width="21" height="26" rx="5" fill="#3be0c3"/>
+<rect x="812" y="169" width="21" height="26" rx="5" fill="#3be0c3"/>
+<rect x="840" y="170" width="19" height="24" rx="4" fill="none" stroke="#ffb370" stroke-width="2"/>
+<rect x="867" y="170" width="19" height="24" rx="4" fill="none" stroke="#ffb370" stroke-width="2"/>
+<text x="1040" y="190" font-size="25" fill="#f3f8ff" font-weight="700" text-anchor="end">22 / 24</text>
+<text x="40" y="266" font-size="22" fill="#f3f8ff" font-weight="600" text-anchor="start">With a link</text>
+<rect x="245" y="245" width="21" height="26" rx="5" fill="#3be0c3"/>
+<rect x="272" y="245" width="21" height="26" rx="5" fill="#3be0c3"/>
+<rect x="299" y="245" width="21" height="26" rx="5" fill="#3be0c3"/>
+<rect x="326" y="245" width="21" height="26" rx="5" fill="#3be0c3"/>
+<rect x="353" y="245" width="21" height="26" rx="5" fill="#3be0c3"/>
+<rect x="380" y="245" width="21" height="26" rx="5" fill="#3be0c3"/>
+<rect x="407" y="245" width="21" height="26" rx="5" fill="#3be0c3"/>
+<rect x="435" y="246" width="19" height="24" rx="4" fill="none" stroke="#ffb370" stroke-width="2"/>
+<text x="1040" y="266" font-size="25" fill="#f3f8ff" font-weight="700" text-anchor="end">7 / 8</text>
+<path d="M40 313 H1040" stroke="#30405b"/>
+<text x="40" y="360" font-size="22" fill="#3be0c3" font-weight="700" text-anchor="start">29 flagged</text>
+<text x="218" y="360" font-size="22" fill="#ffb370" font-weight="700" text-anchor="start">3 missed</text>
+<text x="1040" y="360" font-size="19" fill="#acc3dc" font-weight="500" text-anchor="end">One square represents one message</text>
+<text x="40" y="402" font-size="20" fill="#acc3dc" font-weight="500" text-anchor="start">Of 270 legitimate messages, 24 also triggered an alert.</text>
+</g></svg>
