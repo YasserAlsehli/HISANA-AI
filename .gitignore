@@ -1,0 +1,20 @@
+# Keep source messages, databases and model exports out of this public analysis.
+.env
+.env.*
+*.sqlite*
+*.db
+*.db-*
+*.zip
+*.pkl
+*.joblib
+*.xlsx
+*.csv
+!data/indicators.csv
+!data/validation.csv
+data/raw/
+data/private/
+private/
+.venv/
+__pycache__/
+*.py[cod]
+.DS_Store
