@@ -46,7 +46,7 @@ HISANA explains why an Arabic message looks suspicious and suggests what to do n
 
 #### دوري في البيانات والذكاء الاصطناعي
 
-- تولّيت مسؤولية جمع البيانات وجمعت معظم الرسائل، وساعدتني زميلتاي في جمع جزء منها.
+- تولّيت مسؤولية جمع بيانات المشروع بالتعاون مع زميلتَيّ، وأسهمنا معًا في بناء مجموعة البيانات المستخدمة في تطوير النموذج.
 - نظّفت البيانات وأخفيت المعلومات الشخصية وعطّلت الروابط ووثّقت أساس تصنيف كل رسالة.
 - بنيت قاعدة معرفة باستخدام SQLite تضم 56 نطاقًا رسميًا موثقًا لـ46 جهة، وحلّلت أنماط الخداع والمؤشرات المشتركة بين الرسائل السليمة والاحتيالية.
 - طوّرت محركًا يجمع بين قواعد قابلة للتفسير ونموذج انحدار لوجستي يعتمد على تمثيل مقاطع الحروف باستخدام TF-IDF.
@@ -83,7 +83,7 @@ In our sample, **24 of 32 real messages labeled as scams had no URL**. We examin
 
 #### My role in data and AI
 
-I led data collection and gathered most of the messages myself, with two teammates contributing additional examples. I cleaned and labeled messages, masked personal details, disabled links and documented the evidence behind each label. I analyzed patterns across legitimate and scam-labeled messages and built a SQLite knowledge base covering 56 verified domains across 46 organizations. I developed and evaluated a detection engine that combines interpretable rules with logistic regression over character-level TF-IDF features. I investigated missed scams and false alarms and documented the limits of the results.
+I led data collection in collaboration with my two teammates. Together, we built the dataset used to develop the model. I cleaned and labeled messages, masked personal details, disabled links and documented the evidence behind each label. I analyzed patterns across legitimate and scam-labeled messages and built a SQLite knowledge base covering 56 verified domains across 46 organizations. I developed and evaluated a detection engine that combines interpretable rules with logistic regression over character-level TF-IDF features. I investigated missed scams and false alarms and documented the limits of the results.
 
 #### Platform development and user experience
 
