@@ -34,7 +34,7 @@ HISANA explains why an Arabic message looks suspicious and suggests what to do n
 ![Of 32 scam-labeled messages, 24 had no URL. The engine flagged 22 of 24 without links and 7 of 8 with links.](media/validation.svg)
 
 <details open>
-<summary><strong>العربية · دوري في الفريق وقراءة النتائج</strong></summary>
+<summary><strong>العربية · مساهمات الفريق وقراءة النتائج</strong></summary>
 
 <div dir="rtl">
 
@@ -42,14 +42,24 @@ HISANA explains why an Arabic message looks suspicious and suggests what to do n
 
 في الفيديو، تصل رسالة عن شحنة متوقفة لشخص ينتظر شحنة فعلًا. يوضّح حصانة كيف تضغط المهلة القصيرة على المتلقي، ويعرض أسباب الاشتباه في الرابط. يفتح المستخدم تطبيق الشحن الرسمي ليتحقق من حالة الشحنة. وإذا سبق له التفاعل مع الرسالة، تقدّم ميزة «الإنقاذ الذكي» خطوات تناسب ما حدث.
 
-### دوري في الفريق
+### مساهمات الفريق
 
-توليت تحليل البيانات وهندستها، ثم تطوير محرك الذكاء الاصطناعي وتقييمه.
+#### دوري في البيانات والذكاء الاصطناعي
 
-- جمعت الرسائل ونظّفتها وأخفيت البيانات الشخصية وعطّلت الروابط ووثّقت أساس التصنيف.
+- تولّيت مسؤولية جمع البيانات وجمعت معظم الرسائل، وساعدني زميلاي في جمع جزء منها.
+- نظّفت البيانات وأخفيت المعلومات الشخصية وعطّلت الروابط ووثّقت أساس تصنيف كل رسالة.
 - بنيت قاعدة معرفة باستخدام SQLite تضم 56 نطاقًا رسميًا موثقًا لـ46 جهة، وحلّلت أنماط الخداع والمؤشرات المشتركة بين الرسائل السليمة والاحتيالية.
 - طوّرت محركًا يجمع بين قواعد قابلة للتفسير ونموذج انحدار لوجستي يعتمد على تمثيل مقاطع الحروف باستخدام TF-IDF.
 - حلّلت الحالات التي فاتت المحرك والإنذارات الخاطئة، ووثّقت حدود النتائج قبل عرضها.
+
+#### تطوير المنصة وتجربة المستخدم
+
+- **الواجهة الخلفية والتكامل** — تولّى أحد أعضاء الفريق تطوير واجهات برمجة التطبيقات باستخدام FastAPI، وربط محرك التحليل وقاعدة البيانات بالمنصة، وتجهيز الخدمة للنشر.
+- **تجربة المستخدم والواجهة الأمامية** — تولّى عضو آخر تصميم رحلة المستخدم في Figma وتطوير واجهات الفحص والنتائج والإنقاذ الذكي. وتعاونّا جميعًا في تحسين تجربة الاستخدام وطريقة عرض النتائج.
+
+#### فكرة الفيديو وتنفيذه
+
+اقترحتُ فكرة السيناريو وطريقة عرضه بصريًا. يبدأ [الفيديو](media/hisana.mp4?raw=true) بلقطة واسعة لحيّ تظهر فيه العمائر والبيوت، ثم يصل إشعار إلى أحد المنازل وننتقل إلى شخص ينتظر شحنة. تولّى زميلاي معًا تنفيذ الفكرة وإنتاج الفيديو.
 
 ### قراءة النتائج
 
@@ -63,7 +73,7 @@ HISANA explains why an Arabic message looks suspicious and suggests what to do n
 </details>
 
 <details>
-<summary><strong>English · My role and findings</strong></summary>
+<summary><strong>English · Team contributions and findings</strong></summary>
 
 ### A delivery message that feels plausible
 
@@ -71,9 +81,20 @@ The video follows someone expecting a parcel who receives a message about a deli
 
 In our sample, **24 of 32 real messages labeled as scams had no URL**. We examined the wording alongside the domain. A request to move to a private channel appeared in 18 of the 32 scam-labeled messages and 14 of the 270 legitimate ones. The overlap illustrates why a single cue can be misleading.
 
-### My role
+### Team contributions
 
-I handled data analysis and engineering for our team at the 2026 نمكّن AI Hackathon, then developed and evaluated the detection engine. I cleaned and labeled messages, masked personal details, disabled links and documented the evidence behind each label. I built a SQLite knowledge base covering 56 verified domains across 46 organizations. The engine combines interpretable rules with logistic regression over character-level TF-IDF features.
+#### My role in data and AI
+
+I led data collection and gathered most of the messages myself, with two teammates contributing additional examples. I cleaned and labeled messages, masked personal details, disabled links and documented the evidence behind each label. I analyzed patterns across legitimate and scam-labeled messages and built a SQLite knowledge base covering 56 verified domains across 46 organizations. I developed and evaluated a detection engine that combines interpretable rules with logistic regression over character-level TF-IDF features. I investigated missed scams and false alarms and documented the limits of the results.
+
+#### Platform development and user experience
+
+- **Backend and integration** — One teammate built the FastAPI endpoints, connected the analysis engine and database to the platform, and prepared the service for deployment.
+- **User experience and frontend** — Another teammate designed the user journey in Figma and built the scan, results and recovery screens. We all helped refine the experience and how the interface presents results.
+
+#### Video concept and production
+
+I proposed the story and visual approach for the [demo video](media/hisana.mp4?raw=true). It opens with a wide shot of a neighborhood of apartment buildings and houses. A notification draws us into one home, where someone is expecting a parcel. My two teammates brought the concept to life and produced the video together.
 
 ### What the results mean
 
